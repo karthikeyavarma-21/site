@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSS content</title>
+        <style>
+                body{
+                    font-family: Arial;
+                    background:#e5e5e5;
+                    margin:0;
+                }
+
+                .header{
+                    background:#1976d2;
+                    color:white;
+                    padding:15px;
+                    font-size:22px;
+                    font-weight:bold;
+                }
+
+                .container{
+                    background:white;
+                    width:85%;
+                    margin:30px auto;
+                    padding:25px;
+                    border-radius:8px;
+                    box-shadow:0 2px 8px rgba(0,0,0,0.2);
+                }
+
+                h1{
+                    color:#1976d2;
+                    
+                }
+
+                pre{
+                    font-family: Arial;
+                    font-size:15px;
+                    line-height:1.6;
+                }
+                .btn{ 
+                    padding:12px 12px;
+                    background:#2196f3;
+                    color:white;
+                    border:none;
+                    border-radius:5px;
+                    cursor:pointer;
+                }
+                .btn1{
+                    padding:12px 12px;
+                    background:#2196f3;
+                    color:white;
+                    border:none;
+                    border-radius:5px;
+                    cursor:pointer;
+                }
+                .navigation{
+                    width:85%;
+                    margin:20px auto 40px auto;
+                    display:flex;
+                    justify-content:space-between;
+                }
+                .topic-info{
+                    background:white;
+                    padding:15px 25px;
+                    margin:20px;
+                    border-left:5px solid #1976d2;
+                    font-size:15px;
+                    color:#444;
+                    border-radius:5px;
+                    box-shadow:0 2px 5px rgba(0,0,0,0.15);
+                }
+
+                .body{
+                margin: 0px;
+                background-color: rgb(228, 230, 233);
+                text-align: center;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            .margin{
+                margin-left: 10px;
+                justify-content: space-between;
+                margin-bottom: 15px;
+            }
+            .field{
+                display: flex;
+                flex-direction: column;
+            }
+            fieldset{
+                width: 800px;
+                height: 1000px;
+                margin:auto;
+                position: relative;
+                border: 0;
+            }
+            .h1{
+                margin: auto;
+                background-color: black;
+                color: white;
+                text-align: center;
+                font-size: 22px;
+                padding: 20px;
+                padding-left: 0%;
+            }
+            .text{
+                text-align: left;
+                font-size: small;
+            }
+            .label{
+                display:flex ;
+                gap: 20px; 
+            }
+            label{
+                text-align: left;
+            }
+            .right{
+                border:  solid black;
+                margin-right: 10px;
+                width: 200px;
+                padding: 10px;
+                background-color: rgb(200, 204, 209);
+                box-shadow: 5px 5px 10px gray;
+                border: 0;
+            }
+            .position{
+                position: absolute;
+                right: 20px;
+                top: 20px;
+            }
+            .position2{
+                position: absolute ;
+                right: 20px;
+                top: 300px;
+            }
+            .input:hover{
+                background-color: rgb(235, 235, 124);
+            }
+            input{
+                border: 0;
+                border-radius: 2px;
+                height: 30px;
+                width: 250px;
+                box-shadow: inset 0px 0px 5px grey;
+            }
+            button{
+                background-color: orange;
+                color: black;
+                padding: 10px 20px;
+                border: none;
+                border-radius: 6px;
+            }
+            .flip-container{
+                perspective:1000px;
+                width:85%;
+                height:1100px;
+                position:relative;
+            }
+            .flip-inner{
+                position:relative;
+                width:100%;
+                height:100%;
+                transition:transform 0.7s;
+                transform-style:preserve-3d;
+            }
+            .flip-container.flipped .flip-inner{
+                transform:rotateY(180deg);
+            }
+            .flip-front, .flip-back{
+                position:absolute;
+                width:100%;
+                height:100%;
+                top:0;
+                left:0;
+                backface-visibility:hidden;
+            }
+            .flip-back{
+                transform:rotateY(180deg);
+                background:rgb(17, 17, 17);
+                color:white;
+                overflow: auto;
+                padding: 20px;
+                width: 85%;
+                height: 1000px;
+            }
+            .flip-back pre{
+                white-space: pre-wrap;
+                font-size: 14px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            CSS Learning
+        </div><br>
+
+        <div class="container">
+            <h1>CHAPTER 1: CSS</h1>
+            <pre>
+            CSS Introduction
+            Syntax
+            Property:value
+
+            **CSS Types
+            </pre>
+            </div>
+
+            <div class="container">
+            <h1>CHAPTER 2:  Inline</h1>
+            <pre>
+            Output: Use below 3 css styles  to design a sample form with header tags and table with cells apply simple css that you know(like border, color,..) using inline css
+            Inline
+            Syntax
+            </pre>
+            </div>
+
+            <div class="container">
+            <h1>CHAPTER 3:  Internal</h1>
+            <pre>
+            Output: Use below 3 css styles  to design a sample form with header tags and table with cells apply simple css that you know(like border, color,..) using Internal css
+            Internal
+            Syntax
+            </pre>
+            </div>
+
+            <div class="container">
+            <h1>CHAPTER 4:  External</h1>
+            <pre>
+            Output: Use below 3 css styles  to design a sample form with header tags and table with cells apply simple css that you know(like border, color,..) using External css
+            External
+            Syntax
+            </pre>
+            </div>
+
+            <div class="container">
+            <h1>CHAPTER 5: CSS Selectors</h1>
+            <pre>
+            Output: Design sample form and use the below  selectors to apply the styles
+                    Selectors:
+            Element Selectors: Apply this to a div and input element
+            ID: apply this to button element
+            Class: apply this to table cells
+            Attribute: Apply this to <a> tag
+            Pseudo class:
+            </pre>
+            </div>
+
+            <div class="container">
+            <h1>CHAPTER 6: Pseudo class</h1>
+            <pre>
+            Output: Design sample form and use the below  selectors to apply the styles.
+                Pseudo class
+            Use of  Pseudo class selector
+            Apply on mouse over for button and div
+            Apply for text box focus 
+            Apply for link visited 
+            https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes >> See this page for pseudo class elements
+            </pre>
+            </div>
+
+
+            <div class="container">	
+            <h1>CHAPTER 7: CSS Properties</h1>
+            <pre>
+            Output: Simple Html page with background styles with head, body and table and divs
+                Background
+            Background-color: Apply different background colors form head, body,  and table
+            Background-image: Apply background image for the background of the page
+            Background-repeat: use small image and repeat it as full background of the page
+            Background-repeat-x-axis: Repeat the background image in x-axis direction
+            Background-repeat-x-axis: Repeat the background image in y-axis direction
+            </pre>
+            </div>
+
+            <div class="container">
+            <h1>CHAPTER 8: Colors</h1>
+            <pre>
+            Output: Use Different colors in you web page for header tags
+                Color
+            Background color:
+            TextColor:
+            DIfferent Color methods:
+            Hexadecimal colors
+            RGB colors
+            RGBA colors
+            HSL colors
+            HSLA colors
+            Identify color using photoshop and colorpicker
+            </pre>
+            </div>
+
+            <div class="container">
+            <h1>CHAPTER 9: Borders</h1>
+            <pre>
+            Output: Use Different Borders in you web page for tables and and table cell and table data
+                Borders
+            Solid
+            Dotted
+            Dashed
+            None
+            Double
+                    Radius
+            Use Radius for the different table cells
+            </pre>
+            </div>
+
+            <div class="container">
+            <h1>CHAPTER 10: Margins</h1>
+            <pre>
+            Output: Use Different Margins in you web page for tables and and table cell and table data
+                Margins
+            Top
+            Bottom
+            Left
+            Right
+            CHAPTER 11: Paddings 
+            Output: Use Different Paddings in you web page for tables and and table cell and table data
+                Padding
+            Top
+            Bottom
+            Left
+            Right
+            Padding vs Margin
+            </pre>
+            </div>
+
+            <div class="container">
+            <h1>CHAPTER 12: Height & Width</h1>
+            <pre>
+            Output: Use Different Height and widths for Html elements and from elements.
+            Height
+            Width
+            </pre>
+            </div>
+
+            <div class="container">
+            <h1>CHAPTER 13: Fonts</h1>
+            <pre>
+            Output: Apply different font elements to the static date in your sample html page
+                    Fonts
+            Font family
+            Font color
+            Size
+            Weight
+            </pre>
+            </div>
+
+            <div class="container">
+            <h1>CHAPTER 14: Positions</h1>
+            <pre>
+            Output: Design sample page with two table and divs with header tags and use the below position for the headers
+                    Position
+            Static
+            Relative
+            FIxed
+            Absolute
+            Sticky
+            </pre>
+            </div>
+
+            <div class="container">
+            <h1>CHAPTER 15: Overflow</h1>
+            <pre>
+            Output: Design multiple divs and apply the below overflow properties
+                Overflow
+            Visible
+            Hidden
+            Scroll
+            auto.	
+                    z-Index
+            z-Index: use z-index for multiple divs overlapping one on another
+            </pre>
+            </div>
+
+            <div class="container">
+            <h1>CHAPTER 16:  Display Properties</h1>
+            <pre>
+            Output: Design multiple divs and apply the below overflow properties
+                Display
+            Inline
+            Block
+            None
+            VIsibility
+            </pre>
+            </div>
+
+            <div class="container">
+            <h1>CHAPTER 17: Alignments</h1>
+            <pre>
+            Output: Design multiple tables with cells and align them randomly
+            Float
+            Aligns
+            Line height
+            Letter space
+            </pre>
+            </div>
+
+            <div class="container">
+            <h1>CHAPTER 18: External CSS and third party css implementation</h1>
+            <pre>
+            Output:  Use DM Library CSS in your html page
+                    Download and use third party styles
+            DM Library CSS: Use pad (4 types), align, color
+            BootStrap CSS: Use button styles.
+            </pre>
+            </div>
+
+            <div class="header">
+        practice example
+        </div><br>
+
+
+        <div class="container flip-container" onclick="flip(this)">
+    <div class="flip-inner">
+        <div class="flip-front">
+        <div class="body">
+        <div class="margin">
+        <h1 class="h1">	 Enter Support Ticket.</h1><br>
+        <fieldset>
+        <p class="text">Enter your information and a descriotion of the issue. Once <br>completed, Submit the form and we will work to resolve the issue</p>
+        <h4 style="padding-left: 0px;" class="text">YOUR CONTACT DETAILS<hr style="width: 65%; margin-left:0px;"></h4>
+
+        <div class="label ">
+
+        <div class="field">
+        <label>Name:</label>
+        <input type="text" class="input"><br>
+
+        <label>Email:</label>
+        <input type="email" class="input"><br>
+        </div>
+
+        <div class="field">
+        <label>Company:</label>
+        <input type="text" class="input"><br>
+
+        <label>Phone:</label>
+        <input type="tel" class="input"><br>
+        </div>
+
+        </div>
+        <div class="text">
+        <h4>SUPPORT TICKET DETAILS<hr style="width: 65%; margin-left:0px;"></h4>
+        <label>URL/Web address</label><br>
+        <input type="url" name="web address" style="width: 65%; height: 30px; border: 0; border-radius: 2px;" class="input"><br><br>
+        <label>Page Type:</label><br>
+        <select class="input " style="width: 200px; border: 0;border-radius: 2px; height: 30px; box-shadow: inset 0px 0px 5px grey;">
+            <option>--select--</option>
+            <option>Home</option>
+            <option>product page</option>
+            <option>about</option>
+        </select><br><br>
+        
+
+        <label>Description</label><br>
+        <textarea class="input" style="width: 52%; border: 0;border-radius: 2px; height: 150px; box-shadow: inset 0px 0px 5px grey;" class="">
+        </textarea><br><br>
+        </div>
+
+        <button type="submit">Submit</button><br><br>
+
+        <div class="right position">
+        <p>For further assistance<br>please contact your<br><h4 style="color: rgb(211, 143, 17);">Support manager.</h4></p>
+
+        <p style="font-size: small;"><b>Office Hours:</b><br> Mon-Fri <br>9am-5pm Central</p>
+        <p style="font-size: smaller;">Currently its 4:45am at our office</p>
+        </div><br> <br>
+
+        <div class="right position2">
+        <div style="text-align:center;padding-top: 5px; font-size: 22px;">
+        <h5>🛠 Support tools</h5>
+        <hr>
+        </div>
+        <p><b>✿GOTO</b>Meeting<sup style="font-size:5px;">@</sup></p>
+        <p><b>&#9881;GOTO</b>Assist<sup style="font-size:5px;">@</sup></p>
+        <p>TeamViewer</p>
+        </div>
+        </fieldset>
+        </div>
+        </div>
+        </div>
+         <div class="flip-back">
+            <pre>
+            &lt;html&gt;
+    &lt;head>
+        &lt;title>practice&lt;/title>
+        &lt;style>
+            body{
+                margin: 0px;
+                background-color: rgb(228, 230, 233);
+                text-align: center;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            .margin{
+                margin-left: 10px;
+                justify-content: space-between;
+                margin-bottom: 15px;
+            }
+            .field{
+                display: flex;
+                flex-direction: column;
+            }
+            fieldset{
+                width: 800px;
+                height: 1000px;
+                margin:auto;
+                position: relative;
+                border: 0;
+            }
+            h1{
+                margin: auto;
+                background-color: black;
+                color: white;
+                text-align: center;
+                font-size: 22px;
+                padding: 20px;
+                padding-left: 0%;
+            }
+            .text{
+                text-align: left;
+                font-size: small;
+            }
+            .label{
+                display:flex ;
+                gap: 20px; 
+            }
+            label{
+                text-align: left;
+            }
+            .right{
+                border:  solid black;
+                margin-right: 10px;
+                width: 200px;
+                padding: 10px;
+                background-color: rgb(200, 204, 209);
+                box-shadow: 5px 5px 10px gray;
+                border: 0;
+            }
+            .position{
+                position: absolute;
+                right: 20px;
+                top: 20px;
+            }
+            .position2{
+                position: absolute ;
+                right: 20px;
+                top: 300px;
+            }
+            .input:hover{
+                background-color: rgb(235, 235, 124);
+            }
+            input{
+                border: 0;
+                border-radius: 2px;
+                height: 30px;
+                width: 250px;
+                box-shadow: inset 0px 0px 5px grey;
+            }
+            button{
+                background-color: orange;
+                color: black;
+                padding: 10px 20px;
+                border: none;
+                border-radius: 6px;
+            }
+
+        &lt;/style&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;div class="margin"&gt;
+        &lt;h1&gt;	 Enter Support Ticket.&lt;/h1&gt;&lt;br&gt;
+        &lt;fieldset&gt;
+        &lt;p class="text"&gt;Enter your information and a descriotion of the issue. Once &lt;br&gt;completed, Submit the form and we will work to resolve the issue&lt;/p&gt;
+        &lt;h4 style="padding-left: 0px;" class="text"&gt;YOUR CONTACT DETAILS&lt;hr style="width: 65%; margin-left:0px;"&gt;&lt;/h4&gt;
+
+        &lt;div class="label "&gt;
+
+        &lt;div class="field"&gt;
+        &lt;label&gt;Name:&lt;/label&gt;
+        &lt;input type="text" class="input"&gt;&lt;br&gt;
+
+        &lt;label&gt;Email:&lt;/label&gt;
+        &lt;input type="email" class="input"&gt;&lt;br&gt;
+        &lt;/div&gt;
+
+        &lt;div class="field"&gt;
+        &lt;label&gt;Company:&lt;/label&gt;
+        &lt;input type="text" class="input"&gt;&lt;br&gt;
+
+        &lt;label&gt;Phone:&lt;/label&gt;
+        &lt;input type="tel" class="input"&gt;&lt;br&gt;
+        &lt;/div&gt;
+
+        &lt;/div&gt;
+        &lt;div class="text"&gt;
+        &lt;h4&gt;SUPPORT TICKET DETAILS&lt;hr style="width: 65%; margin-left:0px;"&gt;&lt;/h4&gt;
+        &lt;label&gt;URL/Web address&lt;/label&gt;&lt;br&gt;
+        &lt;input type="url" name="web address" style="width: 65%; height: 30px; border: 0; border-radius: 2px;" class="input"&gt;&lt;br&gt;&lt;br&gt;
+        &lt;label&gt;Page Type:&lt;/label&gt;&lt;br&gt;
+        &lt;select class="input " style="width: 200px; border: 0;border-radius: 2px; height: 30px; box-shadow: inset 0px 0px 5px grey;"&gt;
+            &lt;option&gt;--select--&lt;/option&gt;
+            &lt;option&gt;Home&lt;/option&gt;
+            &lt;option&gt;product page&lt;/option&gt;
+            &lt;option&gt;about&lt;/option&gt;
+        &lt;/select>&lt;br&gt;&lt;br&gt;
+        
+
+        &lt;label&gt;Description&lt;/label&gt;&lt;br&gt;
+        &lt;textarea class="input" style="width: 52%; border: 0;border-radius: 2px; height: 150px; box-shadow: inset 0px 0px 5px grey;" class=""&gt;
+        &lt;/textarea&gt;&lt;br&gt;&lt;br&gt;
+        &lt;/div&gt;
+
+        &lt;button type="submit"&gt;Submit&lt;/button&gt;&lt;br&gt;&lt;br&gt;
+
+        &lt;div class="right position"&gt;
+        &lt;p&gt;For further assistance&lt;br&gt;please contact your&lt;br&gt;&lt;h4 style="color: rgb(211, 143, 17);"&gt;Support manager.&lt;/h4>&lt;/p&gt;
+
+        &lt;p style="font-size: small;"&gt;&lt;b&gt;Office Hours:&lt;/b&gt;&lt;br&gt; Mon-Fri &lt;br&gt;9am-5pm Central&lt;/p&gt;
+        &lt;p style="font-size: smaller;"&gt;Currently its 4:45am at our office&lt;/p&gt;
+        &lt;/div&gt;&lt;br&gt; &lt;br&gt;
+
+        &lt;div class="right position2"&gt;
+        &lt;div style="text-align:center;padding-top: 5px; font-size: 22px;"&gt;
+        &lt;h5&gt;🛠 Support tools&lt;/h5&gt;
+        &lt;hr&gt;
+        &lt;/div&gt;
+        &lt;p&gt;&lt;b&gt;✿GOTO&lt;/b&gt;Meeting&lt;sup style="font-size:5px;"&gt;@&lt;/sup&gt;&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;&#9881;GOTO&lt;/b&gt;Assist&lt;sup style="font-size:5px;"&gt;@&lt;/sup&gt;&lt;/p&gt;
+        &lt;p&gt;TeamViewer&lt;/p&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;/fieldset&gt;
+    </pre>
+    </div>
+    </div>
+    </div>
+    
+    
+    
+    
+    
+    <div class="container flip-container" onclick="flip(this)">
+    <div class="flip-inner">
+        <div class="flip-front">
+    
+     <h1>
+            Table with rowspan and colspan with colors
+        </h1><br>
+        <center>
+        <table border="1" style="width: 500px; height: 500px; border-collapse: collapse;">
+            <tr>
+                <td style="background-color: red;">Cell</td>
+                <td colspan="2" style="background-color: green;">Cell</td>
+                <td rowspan="2" style="background-color: black; color: white;" >Cell</td>
+            </tr>
+            <tr>
+                <td rowspan="2" style="height: 50px;">Cell</td>
+                <td colspan="2"style="background-color: orange;">Cell</td>
+            </tr>
+            <tr>
+                <td colspan="2" rowspan="2" style="background-color: purple">
+                    <table border="1" style="border-color: white; margin: auto;border-collapse: collapse;">
+                        <tr>
+                            <td>Cell</td>
+                            <td>Cell</td>
+                        </tr>
+                        <tr>
+                            <td>Cell</td>
+                            <td>Cell</td>
+                        </tr>
+                    </table>
+                </td>
+                <td rowspan="2" style="background-color: grey;">Cell</td>
+            </tr>
+            <tr>
+                <td rowspan="2" style=" background-color: pink;">Cell</td>
+            </tr>
+            <tr>
+                <td colspan="3" style="background-color: yellow;">Cell</td>
+            </tr>
+        </table><br><br> <br>
+        
+    </div>    
+    </center>
+    <div class="flip-back">
+        <pre>
+        &lt;h1&gt;
+            Table with rowspan and colspan with colors
+        &lt;/h1>&lt;br&gt;
+        &lt;center&gt;
+        &lt;table border="1" style="width: 500px; height: 500px; border-collapse: collapse;"&gt;
+            &lt;tr&gt;
+                &lt;td style="background-color: red;"&gt;Cell&lt;/td&gt;
+                &lt;td colspan="2" style="background-color: green;"&gt;Cell&lt;/td&gt;
+                &lt;td rowspan="2" style="background-color: black; color: white;" &gt;Cell&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td rowspan="2" style="height: 50px"&gt;Cell&lt;/td&gt;
+                &lt;td colspan="2"style="background-color: orange;"&gt;Cell&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td colspan="2" rowspan="2" style="background-color: purple"&gt;
+                    &lt;table border="1" style="border-color: white; margin: auto;border-collapse: collapse;"&gt;
+                        &lt;tr&gt;
+                            &lt;td&gt;Cell&lt;/td&gt;
+                            &lt;td&gt;Cell&lt;/td&gt;
+                        &lt;/tr&gt;
+                        &lt;tr&gt;
+                            &lt;td&gt;Cell&lt;/td&gt;
+                            &lt;td&gt;Cell&lt;/td&gt;
+                        &lt;/tr&gt;
+                    &lt;/table&gt;
+                &lt;/td&gt;
+                &lt;td rowspan="2" style="background-color: grey;"&gt;Cell&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td rowspan="2" style=" background-color: pink;"&gt;Cell&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td colspan="3" style="background-color: yellow;"&gt;Cell&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;&lt;br&gt;&lt;br&gt; &lt;br&gt;
+    &lt;/div&gt;    
+    &lt;/center&gt;
+            </pre>
+    </div>
+    </div>
+    </div>
+    
+        
+        
+
+        <div class="navigation">    
+            <a href="home.html">
+                    <button class="btn">Back Home</button>
+            </a>
+
+            <a href="javascript content.html">
+                    <button class="btn1">Next Page</button>
+            </a>
+        </div>
+        
+        <script>
+function flip(card){
+card.classList.toggle("flipped");
+}
+
+</script>
+    </body>
+</html>

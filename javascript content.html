@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JavaScript content</title>
+        <style>
+            body{
+    font-family: Arial;
+    background:#e5e5e5;
+    margin:0;
+}
+
+.header{
+    background:#1976d2;
+    color:white;
+    padding:15px;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.container{
+    background:white;
+    width:85%;
+    margin:30px auto;
+    padding:25px;
+    border-radius:8px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.2);
+}
+
+h1{
+    color:#1976d2;
+    
+}
+
+pre{
+    font-family: Arial;
+    font-size:15px;
+    line-height:1.6;
+}
+.btn{ 
+    padding:12px 12px;
+    background:#2196f3;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+.btn1{
+    padding:12px 12px;
+    background:#2196f3;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+.navigation{
+    width:85%;
+    margin:20px auto 40px auto;
+    display:flex;
+    justify-content:space-between;
+}
+.topic-info{
+    background:white;
+    padding:15px 25px;
+    margin:20px;
+    border-left:5px solid #1976d2;
+    font-size:15px;
+    color:#444;
+    border-radius:5px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.15);
+}
+
+</style>
+    </head>
+    <body>
+        <div class="header">
+            JavaScript
+        </div><br>
+        <div class="container">
+            <h1>Chapter 1: Basics</h1>
+            <pre>    
+            Output: Design a simple button on click of button display “hello javascript”  
+            1. What is javascript 
+            2. Why to use 
+            3. Study how can javascript can change the HTML page 
+            4. Where to Use : syntax  
+            5. Case sensitive
+            </pre>      
+        </div>
+        
+        <div class="container">
+            <h1>Chapter 2: Display Properties</h1>
+            <pre>   
+            Output: Display an element value from javascript using below properties 
+            1. Get element by id 
+            2. InnerHtml 
+            3. document.Write 
+            4. Console.log 
+            5. Window.alert
+            </pre>
+        </div>
+        
+        <div class="container">
+            <h1>Chapter 3: Statements</h1>
+            <pre>  
+            Output: Use all the below in a simple javascript page to display text and words 
+            1. Identifiers 
+            2. Literals: display number and string literals 
+            3. Variables: declare two variables and display the sum of two variables 
+            a. Number 
+            b. String 
+            c. Array 
+            d. Undefined 
+            e. null 
+            4. Expressions 
+            5. Comments 
+            a. Single line 
+            b. Multi line 
+            6. JavaScript and Camel Case
+            </pre>
+        </div>
+        
+        <div class="container">
+            <h1>Chapter 4: Data Types</h1>
+            <pre> 
+            1. Numbers 
+            2. Strings
+            </pre>
+        </div>
+        
+        <div class="container">
+            <h1>Chapter 5: Operators</h1>
+            <pre>  
+            Output: add two numbers and add two statements 
+            1. Arithmetic Operators 
+            2. Assignment Operators 
+            3. String Operators 
+            4. Comparison Operators 
+            5. Logical Operators
+            </pre>
+        </div>
+        
+        <div class="container">
+            <h1>Chapter 6: String Methods</h1>
+            <pre> 
+            Output: Display string length and first and last char 
+            1. String length 
+            2. String Index 
+            3. Search for a string in a word 
+            4. Substring 
+            5. String replace 
+            6. String case lowercase and uppercase 
+            7. String trim 
+            8. String cut
+            </pre>
+        </div>
+        
+        <div class="container">
+            <h1>Chapter 7: Array</h1>
+            <pre> 
+            Output: Take CPU as array and display it properties 
+            1. Create an array and array elements 
+            2. Array Keyword 
+            3. Pop 
+            4. Push 
+            5. Shifting 
+            6. Sort
+            </pre>
+        </div>
+        
+        <div class="container">
+            <h1>Chapter 8: Function</h1>
+            <pre>  
+            Output: Write a simple function to display your name in bold and blue color 
+            1. Function syntax 
+            2. Function keyword 
+            3. Function parameters 
+            4. Function Invoke/calls 
+            5. Function returns 
+            6. Local variables and global variables  
+            </pre>
+        </div>
+
+        <div class="container">
+            <h1>Chapter 9: Objects</h1>
+            <pre>  
+            Output: Take computer as object and display all its properties 
+            1. Declare and definition 
+            2. Properties and use of properties 
+            3. Object methods 
+            4. this 
+            5. Date: Display date in 5 different formats 
+            a. Date() 
+            b. Date Methods to get the date 
+            6. Math 
+            Ex: Format date, format currency 
+            // Details explanation of array and objects 
+            var a= [];  //creates a new empty array 
+            var a= {}; //creates a new empty object 
+            var a = {}; is equivalent to var a= new Object(); 
+            <a href=https://stackoverflow.com/questions/33514915/what-s-the-difference-between-and-while-declaring-a-javascript-array/33514961>https://stackoverflow.com/questions/33514915/what-s-the-difference-between-and-while-declaring-a-javascript-array/33514961</a>  >> study the below url to know indetail about the array and object 
+            down vote 
+            In JavaScript Arrays and Objects are actually very similar, although on the outside they can look a bit 
+            different. 
+            For an array: 
+            var array = []; array[0] = "hello"; array[1] = 5498; array[536] = new Date(); 
+            As you can see arrays in JavaScript can be sparse (valid indicies don't have to be consecutive) and they can contain any type of variable! That's pretty convenient. 
+            But as we all know JavaScript is strange, so here are some weird bits: 
+            array["0"] === "hello"; // This is true array["hi"]; // undefined array["hi"] = "weird"; // works but does not save any data to array array["hi"]; // still undefined! 
+            This is because everything in JavaScript is an Object (which is why you can also create an array using  new Array()). 
+            As a result every index in an array is turned into a string and then stored in an object, so an array is just an object that doesn't allow anyone to store anything with a key that isn't a positive integer. 
+            So what are Objects? 
+            Objects in JavaScript are just like arrays but the "index" can be any string. 
+            var object = {}; object[0] = "hello"; // OK object["hi"] = "not weird"; // OK 
+            You can even opt to not use the square brackets when working with objects! 
+            console.log(object.hi); // Prints 'not weird' object.hi = "overwriting 'not weird'"; 
+            You can go even further and define objects like so: 
+            var newObject = { a: 2, }; newObject.a === 2; // true 
+            </pre>
+        </div>
+
+        <div class="container">
+            <h1>Chapter 10: Events</h1>
+            <pre>  
+            Output: Implement onblur, onmouseover and on shift key press events in a web form 
+            1. Html Element Events 
+            2. Mouse Events 
+            3. Click Events 
+            4. Load Events 
+            5. Keyboard events 
+            <a href=https://www.tutorialspoint.com/javascript/javascript_events.htm>https://www.tutorialspoint.com/javascript/javascript_events.htm</a> >>> See how many different types of 
+            events 
+            Click 
+            Blur 
+            Move 
+            Exercise: Design a HTML form with two input text box controls 
+            ● Enter first number 
+            ● Enter second number 
+            Add a button below “Get Sum” 
+            .. User will come to the page and enter first number and second number then click the button “Get Sum” 
+            then  write a function for button click event in that read the first and second numbers using 
+            Document . get element by id and do the sum of two number and display the sum below the button like “ 
+            Sum of above two numbers is : “” 
+            </pre>
+        </div>
+
+        <div class="container">
+            <h1>Chapter 11: Conditions:</h1>
+            <pre>  
+            Output: Single conditions: Take a variable and assign your first name and check with your surname, 
+            firstname, lastname to check the conditions 
+            1. If  :  
+            2. If else 
+            3. Else if  
+            4. Switch 
+            a. Case 
+            b. Break 
+            c. Default 
+            </pre>
+        </div>
+
+        <div class="container">
+            <h1>Chapter 12: Loop conditions</h1>
+            <pre> 
+            5. For loop: Display 10 numbers using for loop 
+            6. While loop: Display Same 10 numbers using for loop 
+            7. Break: break the for loop if the value is 8 
+            </pre>
+        </div>
+
+        <div class="container">
+            <h1>Chapter 13: Dialog boxes</h1>
+            <pre> 
+            1. Alert dialog box 
+            2. Confirm dialog box 
+            3. Prompt dialog box
+            </pre>
+        </div>
+        
+        <div class="container">
+            
+            <h1>Chapter 14: Error Handling</h1>
+            <pre> 
+            1. Try 
+            2. Catch 
+            3. Finally
+            </pre>
+        </div>
+        
+        <div class="container">
+            <h1>Chapter 15: Use External javascript files:</h1>
+            <pre> 
+            Download wow slider and use in your html page.. 
+            1. External javascript 
+            2. External reference 
+            Concepts to revise/know 
+            1. What is JavaScript? 
+            2. Is JavaScript and Java the same? 
+            3. Global variables vs local variables? 
+            4. What is this keyword? 
+            5. What would be the result of 3+2+"7" 
+            6. How to declare an array and object?
+            </pre>
+        </div>
+            
+        
+        <div class="header">
+            HTML Form Submission
+        </div><br> 
+        
+        <div class="container">
+            <h1>Chapter 1: Form tag attributes</h1>
+            <pre>  
+            Output: Create a sample form with first and last name and submit to another html page using from use form 
+            methods 
+            1. Form action 
+            2. Name 
+            3. ID
+            </pre>
+        </div>
+        
+        <div class="container">
+            <h1>Chapter 2: Form Submit</h1>
+            <pre> 
+            Output: Submit the same form using HTML form methods 
+            1. Get 
+            2. Post 
+            3. OnSubmit: what is the use on onsubmit for form
+            </pre>
+        </div>
+        
+        <div class="container">
+            <h1>Chapter 3: Javascript submit</h1>
+            <pre> 
+            Output: Create a sample form and don’t submit it using default form action.. Submit it the from in 
+            javascript using submit button  
+            ISPOSTBACK
+            </pre>
+        </div>
+        
+        <div class="container">
+            <h1>Chapter 4: Form Submit using button</h1>
+            <pre> 
+            Output: Don’t use submit button in a form and create a normal button and submit the form on button click 
+            1. Required: use this for html elements and validate in javascript 
+            2. Number: Validate number 
+            3. Create
+            </pre>
+        </div>
+
+        <div class="navigation">
+        <a href="home.html">
+             <button class="btn">Back Home</button>
+        </a>
+
+        <a href="sqlcontent.html">
+             <button class="btn1">Next Page</button>
+        </a>
+    </div>
+    
+    </head>
+</html>

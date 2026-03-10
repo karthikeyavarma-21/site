@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Learning Home Page</title>
+        <style>
+            body{
+                font-family: Arial;
+                background:#f5f5f5;
+                margin:0;
+            }
+            .header{
+                background:#1976d2;
+                color:white;
+                padding:15px;
+                font-size:22px;
+                font-weight:bold;
+            }
+            .intro{
+                background:white;
+                margin:20px;
+                padding:25px;
+                border-radius:8px;
+                box-shadow:0 2px 5px rgba(0,0,0,0.2);
+            }
+
+            .intro h1{
+                margin-top:0;
+                color:#333;
+            }
+
+            .intro p{
+                line-height:1.6;
+                color:#444;
+            }
+
+            .intro ul{
+                line-height:1.8;
+            }
+            .controls{
+                padding:20px;
+            }
+            .controls input{
+                padding:10px;
+                width:250px;
+                border:1px solid #ccc;
+                border-radius:5px;
+            }
+            .controls select{
+                padding:10px;
+                border:1px solid #ccc;
+                border-radius:5px;
+            }
+            .container{
+                display:flex;
+                flex-wrap:wrap;
+                gap:20px;
+                padding:20px;
+            }
+            .card{
+                background:white;
+                width:200px;
+                padding:20px;
+                border-radius:8px;
+                box-shadow:0 2px 5px rgba(0,0,0,0.2);
+            }
+            .card h3{
+                margin:0;
+            }
+            .category{
+                color:gray;
+                margin-top:5px;
+            }
+            .btn{
+                margin-top:15px;
+                padding:8px 12px;
+                background:#2196f3;
+                color:white;
+                border:none;
+                border-radius:5px;
+                cursor:pointer;
+            }
+            .btn:hover{
+                background:#0b7dda;
+            }
+
+        </style>
+    </head>
+
+    <body>
+
+        <div class="header">
+        Learning Dashboard
+        </div>
+
+        <div class="intro">
+
+        <h1>Welcome to Our Web Development Learnings</h1>
+
+        <p>
+        This learninga helps beginners understand web development and database concepts step by step.
+        The course starts with the fundamentals of <b>HTML</b> and gradually moves to
+        <b>CSS</b>, <b>JavaScript</b>, <b>AJAX</b>, and <b>SQL</b>, helping learners build
+        strong front-end and back-end development skills.
+        </p>
+
+        <p>
+        Students will learn how to create web pages, design user interfaces, handle form submissions,
+        communicate with servers using AJAX, and manage data using SQL databases. Each topic includes
+        practical examples and exercises to gain hands-on experience.
+        </p>
+
+        <h3>The Course Covers:</h3>
+
+        <ul>
+        <li><b>HTML</b> – Structure of web pages, basic tags, tables, and forms</li>
+        <li><b>CSS</b> – Styling web pages using different CSS techniques</li>
+        <li><b>JavaScript</b> – Adding interactivity and dynamic behavior</li>
+        <li><b>AJAX</b> – Sending and receiving data without reloading the page</li>
+        <li><b>SQL</b> – Creating databases, managing tables, and writing queries</li>
+        </ul>
+
+        <p>
+        By the end of this course, learners will be able to build complete web applications
+        from scratch and manage data effectively using databases.
+        </p>
+
+        </div>
+
+        
+        <div class="controls">
+        <input type="text" id="searchInput" onkeyup="searchCourse()" placeholder="Search course...">
+     
+        <div class="container">
+
+        <div class="card">
+        <h3>HTML</h3>
+        <a href="htmlcontent.html">
+        <button class="btn">Click Me</button>
+        </a>
+        </div>
+
+        <div class="card">
+        <h3>HTML Forms</h3>
+        <a href="html forms.html">
+        <button class="btn">Click Me</button>
+        </a>
+        </div>
+
+        <div class="card">
+        <h3>CSS</h3>
+        <a href="css.html">
+        <button class="btn">Click Me</button>
+        </a>
+        </div>
+
+        <div class="card">
+        <h3>JavaScript</h3>
+        <a href="javascript content.html">
+        <button class="btn">Click Me</button>
+        </a>
+        </div>
+
+        <div class="card">
+        <h3>SQL</h3>
+        <div class="category">Database</div>
+        <a href="sqlcontent.html">
+        <button class="btn">Click Me</button>
+        </a>
+        </div>
+
+        </div>
+
+        <script>
+            function searchCourse(){
+
+            let input = document.getElementById("searchInput").value.toLowerCase();
+            let cards = document.getElementsByClassName("card");
+
+            for(let i=0;i<cards.length;i++){
+
+            let title = cards[i].getElementsByTagName("h3")[0].innerText.toLowerCase();
+
+            if(title.includes(input)){
+            cards[i].style.display="block";
+            }
+            else{
+            cards[i].style.display="none";
+            }
+
+            }
+
+            }
+        </script>
+
+    </body>
+</html>
